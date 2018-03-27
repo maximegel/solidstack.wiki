@@ -6,7 +6,7 @@ Here, you will find a documentation related to all packages provided by SolidSta
 ### SolidStack.Core
 
 - Getting started
-- Protecting your methods with the **`Contract` class**
+- Protecting your methods with the **`Guard` class**
 
 #### SolidStack.Core.Flow (in progess...)
 
