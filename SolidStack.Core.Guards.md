@@ -5,7 +5,7 @@
 ### Table of contents
 
 - Getting started
-- Protecting your methods with the **`Contract` class**
+- Protecting your methods with the **`Guard` class**
 
 ## Getting Started
 
@@ -35,7 +35,7 @@ First, [install NuGet](http://docs.nuget.org/docs/start-here/installing-nuget). 
 PM> Install-Package SolidStack.Core
 ```
 
-## Protecting your methods with the **`Contract` class**
+## Protecting your methods with the **`Guard` class**
 
 Preconditions...
 
