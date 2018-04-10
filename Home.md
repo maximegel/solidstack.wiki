@@ -5,10 +5,10 @@ Here, you will find a documentation related to all packages provided by SolidSta
 
 ### SolidStack.Core
 
-#### SolidStack.Core.Guards
+#### [SolidStack.Core.Guards](https://github.com/softframe/solidstack/wiki/SolidStack.Core.Guards)
 
-- Getting started
-- Protecting your methods with the **`Guard` class**
+- [Getting started](https://github.com/softframe/solidstack/wiki/SolidStack.Core.Guards#getting-started)
+- [Protecting your methods with the **`Guard` class**](https://github.com/softframe/solidstack/wiki/SolidStack.Core.Guards#protecting-your-methods-with-the-guard-class)
 
 #### SolidStack.Core.Flow (in progess...)
 
