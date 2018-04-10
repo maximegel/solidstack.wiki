@@ -3,7 +3,9 @@ Here, you will find a documentation related to all packages provided by SolidSta
 
 ## Table of contents
 
-### SolidStack.Core.Guards
+### SolidStack.Core
+
+#### SolidStack.Core.Guards
 
 - Getting started
 - Protecting your methods with the **`Guard` class**
