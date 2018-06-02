@@ -169,4 +169,4 @@ public IEnumerable<int> Foo()
 <!-- Resources: -->
 [guard-clauses-url]: https://medium.com/softframe/what-are-guard-clauses-and-how-to-use-them-350c8f1b6fd2
 [nuget-install-url]: http://docs.nuget.org/docs/start-here/installing-nuget
-[pkg-url]: https://www.nuget.org/packages/solidstack.core
+[pkg-url]: https://www.nuget.org/packages/SolidStack.Core.Guards/
