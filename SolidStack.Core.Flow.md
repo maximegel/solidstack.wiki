@@ -36,7 +36,7 @@ PM> Install-Package SolidStack.Core.Flow
 
 In progess...
 
-## Avoid throwing exceptions using the  **`Result`  type**
+## Avoid throwing exceptions using the **`Result` type**
 
 In progess...
 
