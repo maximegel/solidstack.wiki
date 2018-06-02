@@ -14,7 +14,7 @@ Here, you will find a documentation related to all packages provided by SolidSta
 
 - Getting started
 - Turning nulls into optional objects with the **`Option` type**
-- Avoiding throwing exceptions using the **`Result` type**
+- Avoid throwing exceptions using the **`Result` type**
 
 #### SolidStack.Core.Equality (coming soon...)
 
