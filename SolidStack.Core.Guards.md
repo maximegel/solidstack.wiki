@@ -1,6 +1,6 @@
 ## Overview
 
-`SolidStack.Core.Guards` provides [guard clauses][guard-clauses-url] that allow you to write pre-conditions and post-conditions for your methods in a readable way.
+`SolidStack.Core.Guards` is an extremely simple, unambiguous and lightweight [*guard clause*][guard-clauses-url] library that allow you to write pre-conditions and post-conditions for your methods in a readable way.
 
 ### Table of contents
 
