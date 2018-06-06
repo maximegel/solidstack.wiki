@@ -1,4 +1,5 @@
 # Welcome to the SolidStack wiki!
+
 Here, you will find documentation for all packages provided by SolidStack.
 
 ## Table of contents
