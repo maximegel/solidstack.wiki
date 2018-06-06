@@ -83,7 +83,7 @@ var productName =
 		.Map();
 ```
 
-## Avoid throwing exceptions using the  **`Result`  type**
+## Avoid throwing exceptions using the **`Result` type**
 
 Throwing exception in your code for an operation that may fail could be bad, because from the point of view of the code consumer, you never know if an exception will be throw or not or even which type of exception could be throw, so you must always catch every possible exceptions. This is where the `Result` type comes into the place.  The `Result` type wraps errors checks and makes it obvious to the code consumer that the invoked operation may return an error or a success.
 
